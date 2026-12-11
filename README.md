@@ -2,7 +2,7 @@
 
 ## Business Intelligence Case Study
 
-This project presents a comprehensive Business Intelligence and Customer Analytics study based on 30,000 e-commerce transactions.
+This project presents a comprehensive Business Intelligence and Customer Analytics study based on 30,000 e-commerce orders from 8,683 unique customer IDs (January 2023 to December 2026).
 
 The objective is to transform raw transactional data into actionable business insights through exploratory data analysis (EDA), KPI reporting, customer analytics, profitability analysis, return analysis, and strategic business recommendations.
 
@@ -19,7 +19,7 @@ The objective is to transform raw transactional data into actionable business in
 
 This analysis focuses on answering the following business questions:
 
-* Which products generate the highest revenue?
+* Which product categories generate the highest revenue?
 * Which categories generate the highest profit?
 * How does customer behavior affect profitability?
 * How do discounts impact profit margins?
@@ -42,9 +42,11 @@ https://www.kaggle.com/datasets/mmumairkhattak/e-commerce-orders-dataset-2026-sc
 
 License: MIT
 
+> **Note:** the dataset appears to be synthetic. Cities do not always match their country, and the same `Customer_ID` can appear with a different gender, country or segment on different orders. The project demonstrates the analysis workflow; the figures do not describe a real business.
+
 ### Dataset Characteristics
 
-* 30,000 transactions
+* 30,000 orders (8,683 unique customer IDs)
 * 41 business-related features
 * Customer demographics
 * Product information
@@ -67,6 +69,8 @@ The dataset is used solely for educational and portfolio purposes.
 * Google Colab
 * Jupyter Notebook
 
+The notebook loads the CSV through Colab's file upload cell. To run it locally, skip that cell; the CSV is already in the repository.
+
 ---
 
 # Revenue Analysis
@@ -87,8 +91,8 @@ The dataset is used solely for educational and portfolio purposes.
 
 * Electronics generated the highest revenue.
 * Revenue distribution across countries was relatively balanced.
-* August represented the strongest sales period.
-* October recorded the weakest monthly performance.
+* Revenue is the sum of `Order_Amount` for all 30,000 orders (about $11.37M), which includes 1,771 cancelled and 3,033 returned orders. Excluding cancelled orders it is about $10.67M.
+* The monthly chart adds up each calendar month across 2023 to 2026, so it shows seasonality, not a trend over time. In that pooled view August is the strongest month and October the weakest.
 
 ---
 
@@ -112,8 +116,8 @@ The dataset is used solely for educational and portfolio purposes.
 
 ### Customer Insights
 
-* Returning customers represented approximately 40% of the customer base.
-* The average customer age was approximately 36 years.
+* About 40% of orders are tagged as Returning customers. The segment, age and gender charts count orders, not unique customers, because the same customer ID can carry different values on different orders.
+* The average customer age across orders was approximately 36 years.
 * Gender distribution was nearly balanced.
 * Customer Lifetime Value was highly right-skewed, indicating a valuable high-spending customer segment.
 
@@ -138,6 +142,7 @@ The dataset is used solely for educational and portfolio purposes.
 * Electronics generated the highest absolute profit.
 * Beauty and Fashion achieved the highest profit margins.
 * Higher discount levels consistently reduced profit margins.
+* Overall profit margin (total profit divided by total revenue) is 19.5%. The 21.97% shown in the KPI dashboard is the simple average of per-order margins.
 * Profitability remained healthy across most categories.
 
 ---
@@ -177,9 +182,10 @@ The dataset is used solely for educational and portfolio purposes.
 E-Commerce-Sales-Customer-Analytics/
 │
 ├── images/
-│   ├── KPI_dashboard.png
-│   ├── revenue_by_category.png
-│   ├── revenue_by_country.png
+│   ├── .gitkeep
+│   ├── kpi_dashboard.png
+│   ├── revenue_category.png
+│   ├── revenue_country.png
 │   ├── monthly_revenue.png
 │   ├── customer_segments.png
 │   ├── customer_age_distribution.png
@@ -189,11 +195,11 @@ E-Commerce-Sales-Customer-Analytics/
 │   ├── profit_margin.png
 │   ├── discount_impact.png
 │   ├── return_rate.png
-│   ├── key_findings.png
-│   └── business_recommendations.png
+│   ├── images_13.png        # business recommendations
+│   └── images_14.png        # key findings
 │
 ├── ecommerce_orders_dataset.csv
-├── E_Commerce_Sales_&_Customer_Analytics.ipynb
+├── E_Commerce_Sales_&_Customer_Analytics_Business_Intelligence_Case_Study.ipynb
 ├── README.md
 └── LICENSE
 ```
