@@ -164,7 +164,27 @@ The notebook loads the CSV through Colab's file upload cell. To run it locally, 
 
 # Key Findings
 
-![Key Findings](images/images_14.png)
+### Revenue Performance
+- Total revenue reached approximately **USD 11.37 million**.
+- Electronics was the largest revenue-generating category.
+- Pooled by calendar month across 2023 to 2026, revenue was relatively stable, with August the strongest month.
+
+### Customer Analytics
+- Orders from Returning customers made up approximately **40%** of all orders.
+- The average customer age was approximately **36 years**.
+- Gender distribution was nearly balanced between male and female customers.
+- Customer Lifetime Value distribution was highly skewed, indicating the presence of valuable high-spending customer segments.
+
+### Profitability
+- Total profit exceeded **USD 2.21 million** (overall margin 19.5%).
+- Electronics generated the highest absolute profit.
+- Beauty and Fashion achieved the highest profit margins.
+- Higher discount levels were consistently associated with lower profit margins.
+
+### Returns
+- The overall return rate was approximately **10.1%**.
+- Fashion products experienced the highest return rates.
+- Electronics maintained relatively moderate return rates despite strong sales volume.
 
 
 ---
@@ -195,8 +215,7 @@ E-Commerce-Sales-Customer-Analytics/
 │   ├── profit_margin.png
 │   ├── discount_impact.png
 │   ├── return_rate.png
-│   ├── images_13.png        # business recommendations
-│   └── images_14.png        # key findings
+│   └── images_13.png        # business recommendations
 │
 ├── ecommerce_orders_dataset.csv
 ├── E_Commerce_Sales_&_Customer_Analytics_Business_Intelligence_Case_Study.ipynb
